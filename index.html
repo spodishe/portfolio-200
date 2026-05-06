@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sanjay Kumar Podishetty — Data Analytics Engineer, RPA Developer & Cloud Enthusiast. Turning complex data into actionable intelligence." />
+  <title>Sanjay Kumar Podishetty | Data Analytics Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <svg class="loader-ring" viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" /></svg>
+      <span class="loader-text">SKP</span>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-bar"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-wrap">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>SKP<span class="logo-bracket">/&gt;</span>
+      </a>
+      <button id="hamburger" class="hamburger" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#publications" class="nav-link">Research</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link btn-nav">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-greeting">
+        <span class="dot"></span> Available for opportunities
+      </p>
+      <h1 class="hero-name">
+        <span class="name-line1">Sanjay Kumar</span>
+        <span class="name-line2">Podishetty</span>
+      </h1>
+      <div class="hero-role">
+        <span class="role-prefix">I'm a&nbsp;</span>
+        <span id="typewriter" class="role-text"></span>
+        <span class="tw-cursor">|</span>
+      </div>
+      <p class="hero-sub">Data Analytics · RPA Automation · Cloud Engineering</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">
+          <i class="fas fa-paper-plane"></i> Let's Connect
+        </a>
+        <a href="#experience" class="btn-ghost">
+          Explore Work <i class="fas fa-arrow-down"></i>
+        </a>
+      </div>
+      <div class="hero-links">
+        <a href="https://www.linkedin.com/in/sanjaypodishetty/" target="_blank" class="hero-icon-link" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:spodishe@gmu.edu" class="hero-icon-link" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://github.com/sanjaykumarpodishetty" target="_blank" class="hero-icon-link" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="tel:+17033897574" class="hero-icon-link" title="Phone">
+          <i class="fas fa-phone"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-wheel"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">// WHO I AM</p>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-visual reveal">
+          <div class="avatar-ring">
+            <div class="avatar-core">
+              <i class="fas fa-user-circle"></i>
+              <span>SK</span>
+            </div>
+          </div>
+          <div class="about-badges">
+            <span class="badge badge-cyan"><i class="fas fa-graduation-cap"></i> MS Graduate</span>
+            <span class="badge badge-purple"><i class="fas fa-chart-bar"></i> Data Analytics</span>
+            <span class="badge badge-orange"><i class="fas fa-robot"></i> RPA Developer</span>
+          </div>
+        </div>
+        <div class="about-text-wrap reveal">
+          <p class="about-p">
+            Data Analytics graduate student at <strong class="hl-cyan">George Mason University</strong> with hands-on experience designing data models, building dashboards, and performing statistical analysis to turn complex financial and operational datasets into clear, actionable insights.
+          </p>
+          <p class="about-p">
+            Proficient with <strong class="hl-purple">Excel, Power BI, SQL, Python, and R</strong> to support forecasting, variance analysis, performance reporting, and exploratory analytics. Experienced in cleaning and integrating data from <strong class="hl-orange">Banner, AWS, and relational databases</strong>, then visualizing patterns for leadership and non-technical stakeholders.
+          </p>
+          <div class="stats-grid">
+            <div class="stat-box reveal">
+              <div class="stat-icon"><i class="fas fa-database"></i></div>
+              <span class="stat-num" data-target="62000">0</span><span class="stat-sfx">+</span>
+              <span class="stat-lbl">Incidents Analyzed</span>
+            </div>
+            <div class="stat-box reveal">
+              <div class="stat-icon"><i class="fas fa-tachometer-alt"></i></div>
+              <span class="stat-num" data-target="90">0</span><span class="stat-sfx">%</span>
+              <span class="stat-lbl">Time Savings Achieved</span>
+            </div>
+            <div class="stat-box reveal">
+              <div class="stat-icon"><i class="fas fa-cloud"></i></div>
+              <span class="stat-num" data-target="70">0</span><span class="stat-sfx">%</span>
+              <span class="stat-lbl">Faster Cloud Provisioning</span>
+            </div>
+            <div class="stat-box reveal">
+              <div class="stat-icon"><i class="fas fa-users"></i></div>
+              <span class="stat-num" data-target="8">0</span><span class="stat-sfx">+</span>
+              <span class="stat-lbl">Staff Mentored</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">// WHAT I KNOW</p>
+        <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon cyan"><i class="fas fa-chart-line"></i></div>
+            <h3>Data Analytics & Viz</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Matplotlib</span>
+            <span class="tag">Seaborn</span>
+            <span class="tag">Plotly</span>
+            <span class="tag">R Studio</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Excel (Advanced)</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">Microsoft Fabric</span>
+            <span class="tag">DAX</span>
+            <span class="tag">Tableau</span>
+            <span class="tag">MicroStrategy</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon purple"><i class="fas fa-cloud"></i></div>
+            <h3>Cloud & DevOps</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">AWS EC2</span>
+            <span class="tag">AWS S3</span>
+            <span class="tag">Lambda</span>
+            <span class="tag">Athena</span>
+            <span class="tag">Redshift</span>
+            <span class="tag">RDS</span>
+            <span class="tag">EKS</span>
+            <span class="tag">Snowflake</span>
+            <span class="tag">Terraform</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Kubernetes</span>
+            <span class="tag">Azure DevOps</span>
+            <span class="tag">ArgoCD</span>
+            <span class="tag">Git / GitLab</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon orange"><i class="fas fa-robot"></i></div>
+            <h3>RPA & Automation</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">UiPath Studio</span>
+            <span class="tag">UiPath StudioX</span>
+            <span class="tag">Document Understanding</span>
+            <span class="tag">Azure Virtual Desktop</span>
+            <span class="tag">Process Automation</span>
+            <span class="tag">Workflow Automation</span>
+            <span class="tag">Exception Handling</span>
+            <span class="tag">RPA Enterprise Framework</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon green"><i class="fas fa-briefcase"></i></div>
+            <h3>Business & Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">Visio</span>
+            <span class="tag">SharePoint</span>
+            <span class="tag">Microsoft 365</span>
+            <span class="tag">Agile / Scrum</span>
+            <span class="tag">SDLC</span>
+            <span class="tag">Bash / Shell</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Selenium</span>
+            <span class="tag">YouTrack</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="certs-row reveal">
+        <h3 class="certs-title">Certifications</h3>
+        <div class="cert-cards">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fab fa-aws"></i></div>
+            <div>
+              <p class="cert-name">AWS Academy Cloud Foundations</p>
+              <p class="cert-issuer">Amazon Web Services</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fab fa-cisco"></i></div>
+            <div>
+              <p class="cert-name">IT Essentials: Introduction to Networks</p>
+              <p class="cert-issuer">Cisco</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">// WHERE I'VE WORKED</p>
+        <h2 class="section-title">Professional <span class="accent">Experience</span></h2>
+      </div>
+
+      <div class="timeline">
+
+        <!-- OFEG Current Role -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card current-role">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Data &amp; Financial Analytics Engineer <span class="current-badge">● Current</span></h3>
+                <p class="tl-company"><i class="fas fa-building"></i> Office of Operational Finance &amp; Enterprise Governance (OFEG) — George Mason University</p>
+              </div>
+              <span class="tl-date">2026 – Present</span>
+            </div>
+            <div class="tl-tags">
+              <span>Microsoft Fabric</span><span>Power BI</span><span>Lambent API</span><span>Archibus</span><span>Python</span><span>SQL</span><span>DAX</span><span>Data Governance</span><span>ETL Pipelines</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Architecting an <strong>end-to-end data pipeline</strong> connecting Lambent API (space/occupancy data) and Archibus (space management) → Microsoft Fabric → Power BI dashboards, enabling unified institutional analytics across financial and operational sources.</li>
+              <li>Delivering <strong>leadership-ready executive dashboards and governance reporting</strong> on a reliable cadence, with validated refresh routines and briefing materials aligned to approved metrics for senior leadership at GMU.</li>
+              <li>Providing <strong>decision support</strong> through clear variance and driver analysis and scenario-based trade-off insights — translating financial and operational performance into actionable intelligence for senior leaders.</li>
+              <li>Building <strong>governed, BI-ready data products</strong> on Microsoft Fabric that integrate financial and operational sources into consistent, reusable datasets and semantic models across the institution.</li>
+              <li>Establishing <strong>trusted, auditable metrics</strong> through standardized definitions, data lineage tracking, quality controls, and transparent change management processes.</li>
+              <li>Automating data preparation and analytics workflows — including API data ingestion and Fabric pipeline orchestration — to deliver <strong>faster, more resilient reporting cycles</strong> and reduce manual effort across dashboards.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- GMU FTO -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Data Analytics Researcher</h3>
+                <p class="tl-company"><i class="fas fa-building"></i> GMU TraCCC – Global Terrorism Trends & Analysis Center</p>
+              </div>
+              <span class="tl-date">Aug 2025 – Dec 2025</span>
+            </div>
+            <div class="tl-tags">
+              <span>Python</span><span>Power BI</span><span>SQL</span><span>R</span><span>Excel</span><span>YouTrack</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Analyzed <strong>62,000+ global terrorism incidents</strong> using the GTTAC database to uncover patterns in tactics, weapon use, and target selection across regions.</li>
+              <li>Built advanced Power BI dashboards tracking key metrics (attack frequency, lethality, target concentration) over 2018–2024, supporting academic and policy stakeholders.</li>
+              <li>Leveraged Matplotlib, Seaborn, and Plotly to craft high-impact visuals — heatmaps, time-series, sunburst, and radial bar charts.</li>
+              <li>Delivered visual and narrative reports directly used in <strong>Small War Journals</strong> and <strong>U.S. State Department</strong> country briefs.</li>
+              <li>Acted as <strong>Scrum Master</strong>, running weekly sprint reviews and stakeholder presentations; project continued into a second semester due to strong impact.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- GMU Fiscal Services -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Business Automation Intern Developer</h3>
+                <p class="tl-company"><i class="fas fa-building"></i> Fiscal Services – George Mason University</p>
+              </div>
+              <span class="tl-date">Sept 2024 – Dec 2025</span>
+            </div>
+            <div class="tl-tags">
+              <span>UiPath Studio</span><span>Azure Virtual Desktop</span><span>GitLab</span><span>Document Understanding</span><span>RPA</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Revamped the Student Accounts refund RPA process — cut processing time from <strong>350 min → 20 min</strong> per batch (>90% time savings) for 70+ students.</li>
+              <li>Shadowed and contributed to the Bank Reconciliation break-fix process, gaining deep expertise in UiPath exception handling and Banner integrations.</li>
+              <li>Developed a <strong>secure automation foldering system</strong> enforcing department-specific access, minimizing execution errors across university operations.</li>
+              <li>Standardized GitLab branching strategy for UiPath projects; trained team members on commits and cherry-picking, improving collaboration and rollback flexibility.</li>
+              <li>Mentored <strong>8 non-technical staff members</strong> in the Citizen Developer Program using UiPath StudioX, driving self-service automation adoption across departments.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Crisil -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">DevOps Engineer</h3>
+                <p class="tl-company"><i class="fas fa-building"></i> Crisil – S&P Global</p>
+              </div>
+              <span class="tl-date">Jan 2023 – Jul 2023</span>
+            </div>
+            <div class="tl-tags">
+              <span>AWS</span><span>Terraform</span><span>Azure DevOps</span><span>Docker</span><span>Kubernetes</span><span>ArgoCD</span><span>Flux</span><span>Bash</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Built <strong>Hyper-Portal</strong>: a self-service cloud provisioning system integrating Azure DevOps + Terraform + AWS — reduced provisioning time from hours to <strong>&lt;30 minutes (70% faster)</strong>.</li>
+              <li>Designed an automated AWS Cost & Usage Report (CUR) pipeline that projected month-end spend daily and emailed reports to stakeholders, enabling proactive budget management.</li>
+              <li>Led AWS WAF proof-of-concept, comparing providers and delivering a recommendation that improved compliance posture and reduced malicious traffic risks.</li>
+              <li>Restructured IAM roles and promoted EC2 instance reuse to drive cloud cost savings.</li>
+              <li>Embedded Agile practices — organized sprint planning, refined DOR/DOD, and improved team velocity and predictability.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">// WHAT I'VE BUILT</p>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal project-featured">
+          <div class="proj-top">
+            <div class="proj-icon cyan"><i class="fas fa-network-wired"></i></div>
+            <div class="proj-links">
+              <span class="proj-org-badge current-work">● Active · OFEG</span>
+            </div>
+          </div>
+          <h3>End-to-End Institutional Data Pipeline</h3>
+          <p>Architecting a full-stack analytics solution connecting Lambent API (occupancy/space data) and Archibus (space management) into Microsoft Fabric, surfacing insights through Power BI dashboards for institutional financial governance and senior leadership at GMU.</p>
+          <div class="proj-metric">
+            <i class="fas fa-stream"></i> Lambent API + Archibus → Microsoft Fabric → Power BI
+          </div>
+          <div class="proj-stack">
+            <span>Microsoft Fabric</span><span>Power BI</span><span>Lambent API</span><span>Archibus</span><span>Python</span><span>SQL</span><span>DAX</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="proj-top">
+            <div class="proj-icon purple"><i class="fas fa-chart-pie"></i></div>
+            <div class="proj-links">
+              <span class="proj-org-badge current-work">● Active · OFEG</span>
+            </div>
+          </div>
+          <h3>Executive Governance Dashboard Suite</h3>
+          <p>Building leadership-ready Power BI dashboards and governance reporting on a reliable cadence for OFEG at GMU — with validated refresh routines, standardized metric definitions, data lineage, and briefing materials aligned to institutional priorities.</p>
+          <div class="proj-metric">
+            <i class="fas fa-tachometer-alt"></i> Trusted metrics · Auditable lineage · Reliable cadence
+          </div>
+          <div class="proj-stack">
+            <span>Power BI</span><span>Microsoft Fabric</span><span>DAX</span><span>Data Governance</span><span>SQL</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="proj-top">
+            <div class="proj-icon cyan"><i class="fas fa-shield-alt"></i></div>
+            <div class="proj-links">
+              <span class="proj-org-badge">GMU TraCCC</span>
+            </div>
+          </div>
+          <h3>FTO Threat Intelligence Dashboard</h3>
+          <p>Analyzed 62,000+ global terrorism incidents from GTTAC database. Built multi-layered Power BI dashboards and Python visualizations tracking FTO vs. non-FTO activity patterns (2018–2024). Results used by U.S. State Department.</p>
+          <div class="proj-metric">
+            <i class="fas fa-database"></i> 62,000+ incidents · Presented to policymakers
+          </div>
+          <div class="proj-stack">
+            <span>Python</span><span>Power BI</span><span>SQL</span><span>R</span><span>Plotly</span><span>Seaborn</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="proj-top">
+            <div class="proj-icon purple"><i class="fas fa-money-check-alt"></i></div>
+            <div class="proj-links">
+              <span class="proj-org-badge">George Mason Univ.</span>
+            </div>
+          </div>
+          <h3>Student Refund Automation</h3>
+          <p>Revamped the RPA process for the Student Accounts department. UiPath automation hosted on Azure Virtual Desktop processes refunds for 70+ students in &lt;20 minutes vs. 350 minutes manually — saving hundreds of hours per semester.</p>
+          <div class="proj-metric">
+            <i class="fas fa-bolt"></i> 350 min → 20 min · &gt;90% time savings
+          </div>
+          <div class="proj-stack">
+            <span>UiPath Studio</span><span>Azure VD</span><span>GitLab</span><span>RPA</span><span>Banner</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="proj-top">
+            <div class="proj-icon orange"><i class="fas fa-server"></i></div>
+            <div class="proj-links">
+              <span class="proj-org-badge">Crisil · S&P Global</span>
+            </div>
+          </div>
+          <h3>Hyper-Portal: Cloud Provisioning</h3>
+          <p>Built a self-service infrastructure provisioning system integrating Azure DevOps pipelines with Terraform and AWS. Teams could deploy resources without manual ops. Reduced provisioning from several hours to &lt;30 minutes.</p>
+          <div class="proj-metric">
+            <i class="fas fa-rocket"></i> ~Hours → 30 min · 70% improvement
+          </div>
+          <div class="proj-stack">
+            <span>Terraform</span><span>AWS</span><span>Azure DevOps</span><span>Docker</span><span>K8s</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="proj-top">
+            <div class="proj-icon green"><i class="fas fa-chart-area"></i></div>
+            <div class="proj-links">
+              <span class="proj-org-badge">Crisil · S&P Global</span>
+            </div>
+          </div>
+          <h3>Real-Time Cloud Cost Monitor</h3>
+          <p>Designed an unattended AWS CUR pipeline that pulled cost & usage data daily, projected month-end spend, and emailed stakeholder reports. Gave leadership early visibility into budget overruns and promoted better resource utilization.</p>
+          <div class="proj-metric">
+            <i class="fas fa-dollar-sign"></i> Automated daily · Proactive budget control
+          </div>
+          <div class="proj-stack">
+            <span>AWS CUR</span><span>Lambda</span><span>Python</span><span>Excel</span><span>Bash</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="proj-top">
+            <div class="proj-icon cyan"><i class="fas fa-lock"></i></div>
+            <div class="proj-links">
+              <span class="proj-org-badge">Crisil · S&P Global</span>
+            </div>
+          </div>
+          <h3>AWS WAF Security PoC</h3>
+          <p>Led proof-of-concept comparing AWS WAF with alternative providers. Delivered a recommendation highlighting pros & cons, features, and organization-unit controls. Minimized malicious traffic risks and improved compliance posture.</p>
+          <div class="proj-metric">
+            <i class="fas fa-shield-virus"></i> Improved compliance · Reduced attack surface
+          </div>
+          <div class="proj-stack">
+            <span>AWS WAF</span><span>Security</span><span>IAM</span><span>Compliance</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="proj-top">
+            <div class="proj-icon purple"><i class="fas fa-folder-open"></i></div>
+            <div class="proj-links">
+              <span class="proj-org-badge">George Mason Univ.</span>
+            </div>
+          </div>
+          <h3>Secure Automation Foldering System</h3>
+          <p>Developed and implemented a department-specific automation access control system within UiPath, ensuring staff could only view and execute automations relevant to their division — enhancing security and reducing execution errors.</p>
+          <div class="proj-metric">
+            <i class="fas fa-key"></i> Department-level RBAC · Zero unauthorized executions
+          </div>
+          <div class="proj-stack">
+            <span>UiPath</span><span>Access Control</span><span>RBAC</span><span>GitLab</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PUBLICATIONS ========== -->
+  <section id="publications" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">// AI RESEARCH</p>
+        <h2 class="section-title">Publication <span class="accent">&amp; Research</span></h2>
+      </div>
+      <div class="pub-card reveal">
+        <div class="pub-badge">NLDB 2025 · Accepted</div>
+        <div class="pub-inner">
+          <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
+          <div class="pub-content">
+            <h3>Multimodal Event Detection: Current Approaches and Defining the New Playground through LLMs and VLMs</h3>
+            <p class="pub-venue"><i class="fas fa-university"></i> Natural Language and Information Systems (NLDB) 2025</p>
+            <p class="pub-abstract">Co-authored AI research on multimodal event detection using supervised transformers and generative LLM/VLM models (GPT-4o, LLaVA) for social media data. Demonstrated that supervised multimodal approaches outperform generative models in event classification precision, while generative models better handle noisy user-generated text (leet speak, elongation, etc.).</p>
+            <div class="pub-tags">
+              <span>LLMs</span><span>VLMs</span><span>GPT-4o</span><span>LLaVA</span><span>NLP</span><span>Multimodal AI</span><span>Event Detection</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">// MY ACADEMICS</p>
+        <h2 class="section-title">Education &amp; <span class="accent">Learning</span></h2>
+      </div>
+      <div class="edu-grid">
+
+        <div class="edu-card reveal">
+          <div class="edu-logo gmu">GMU</div>
+          <div class="edu-info">
+            <span class="edu-degree">Master of Science</span>
+            <h3>Data Analytics Engineering</h3>
+            <p class="edu-school"><i class="fas fa-map-marker-alt"></i> George Mason University, Fairfax, VA</p>
+            <p class="edu-date"><i class="fas fa-calendar"></i> Jan 2024 – Dec 2025</p>
+            <div class="gpa-bar">
+              <span class="gpa-label">GPA</span>
+              <div class="gpa-track">
+                <div class="gpa-fill" data-gpa="95.75"></div>
+              </div>
+              <span class="gpa-value">3.83 / 4.0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-logo vbit">VBIT</div>
+          <div class="edu-info">
+            <span class="edu-degree">Bachelor of Technology</span>
+            <h3>Computer Science &amp; Engineering</h3>
+            <p class="edu-school"><i class="fas fa-map-marker-alt"></i> Vignana Bharathi Institute of Technology, India</p>
+            <p class="edu-date"><i class="fas fa-calendar"></i> Aug 2019 – Jun 2023</p>
+            <div class="gpa-bar">
+              <span class="gpa-label">GPA</span>
+              <div class="gpa-track">
+                <div class="gpa-fill" data-gpa="96.5"></div>
+              </div>
+              <span class="gpa-value">3.86 / 4.0</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Leadership -->
+      <div class="section-header reveal" style="margin-top: 5rem;">
+        <p class="section-tag">// BEYOND THE CLASSROOM</p>
+        <h2 class="section-title">Leadership &amp; <span class="accent">Activities</span></h2>
+      </div>
+      <div class="leadership-grid">
+        <div class="lead-card reveal">
+          <div class="lead-icon"><i class="fas fa-users-cog"></i></div>
+          <h4>Resource &amp; Skill Management Lead</h4>
+          <p class="lead-org">IEEE VBIT Student Branch</p>
+          <p class="lead-date">2022 – 23</p>
+          <p>Mentored students from diverse backgrounds to build interests and projects across different technical domains.</p>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lead-icon"><i class="fas fa-laptop-code"></i></div>
+          <h4>Vice Chairperson, Computer Society</h4>
+          <p class="lead-org">IEEE VBIT Student Branch</p>
+          <p class="lead-date">2021 – 22</p>
+          <p>Organized and designed events including hackathons, fostering innovation and technical collaboration.</p>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lead-icon"><i class="fas fa-star"></i></div>
+          <h4>Organizing Committee — Hospitality</h4>
+          <p class="lead-org">AVISHKAR Flagship Event, IEEE</p>
+          <p class="lead-date">3 Consecutive Tenures</p>
+          <p>Contributed across all three tenures to the success of IEEE's flagship technical and cultural festival.</p>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lead-icon"><i class="fas fa-bullhorn"></i></div>
+          <h4>Public Relations Officer</h4>
+          <p class="lead-org">VIBHA Cultural Club, VBIT</p>
+          <p class="lead-date">VBIT</p>
+          <p>Led the PR team, managed budgets, and coordinated guests and celebrities for cultural fests.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">// GET IN TOUCH</p>
+        <h2 class="section-title">Let's <span class="accent">Connect</span></h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <p class="contact-intro">I'm actively looking for new opportunities in Data Analytics, Business Intelligence, and Cloud Engineering. Whether you have a question, a project, or just want to say hi — my inbox is always open!</p>
+          <div class="contact-items">
+            <a href="mailto:spodishe@gmu.edu" class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-value">spodishe@gmu.edu</span>
+              </div>
+            </a>
+            <a href="tel:+17033897574" class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="contact-item-label">Phone</span>
+                <span class="contact-item-value">+1 (703) 389-7574</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/sanjaypodishetty/" target="_blank" class="contact-item">
+              <div class="contact-item-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <span class="contact-item-label">LinkedIn</span>
+                <span class="contact-item-value">linkedin.com/in/sanjaypodishetty</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Opportunity / Collaboration" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Hi Sanjay, I'd love to connect about..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-note">* This form uses mailto — your default email client will open.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>SKP<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-text">Designed &amp; Built by <strong>Sanjay Kumar Podishetty</strong></p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/sanjaypodishetty/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:spodishe@gmu.edu"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/sanjaykumarpodishetty" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+      <p class="footer-copy">© 2025 Sanjay Kumar Podishetty. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-top" title="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
